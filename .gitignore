@@ -1,0 +1,20 @@
+.env
+.env.*
+
+node_modules/
+
+dist/
+
+*.tsbuildinfo
+
+# Test outputs
+*.test
+*.out
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
