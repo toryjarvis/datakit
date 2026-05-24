@@ -1,1 +1,2 @@
-//mean, median, mode, variance, std dev, percentile
+// test dataset
+const data = [2, 4, 5, 5, 5, 6, 9, 9]
